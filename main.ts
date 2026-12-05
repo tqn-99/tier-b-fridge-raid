@@ -10,7 +10,7 @@ import { join } from 'node:path';
 
 // The recipe, one line per array entry; blank strings are blank lines.
 const LINES = [
-  'The Golden Skillet Cake — cheesy oat, egg & spinach',
+  'The Golden Skillet Cake — crisp golden base, soft cheesy middle, cool yogurt on top',
   'Serves 1 · 10 minutes · 1 pan · about 34g protein',
   '',
   'Ingredients',
@@ -24,10 +24,10 @@ const LINES = [
   '',
   'Steps',
   '1. Tip the spinach into the pan with a splash of water; cook 2 minutes until wilted, then press out the water with a spoon.',
-  '2. Beat the eggs with the oats, half the yogurt, the cheddar and a good pinch of salt and pepper, then stir in the spinach.',
-  '3. Wipe the pan, heat the oil, pour in the mix and flatten it; cook 3 minutes until golden at the base.',
-  '4. Flip it (slide onto a plate, then back in) and cook 2 minutes more.',
-  '5. Slide onto a plate, spoon over the rest of the yogurt and scatter the chilli flakes. Eat straight away — no oven, no blender, one pan to wash.',
+  '2. Beat the eggs with the oats, half the yogurt, the cheddar and plenty of black pepper, then stir in the spinach.',
+  '3. Wipe the pan, heat the oil, pour in the mix and flatten it; cook 3 minutes until crisp and golden at the base.',
+  '4. Put a lid or plate over the pan and cook 2 minutes more — no flip, no mess.',
+  '5. Slide onto a plate, spoon over the rest of the yogurt and scatter the chilli flakes. Eat straight away — one pan to wash.',
   '',
   'Protein: about 34g per serving (eggs 12g, yogurt 10g, cheddar 7g, oats 5g).',
 ];
